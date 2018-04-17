@@ -4,4 +4,5 @@
 * object stroage
 * data refinement
 * create connection
-* tag define
+* tag define for contents classification
+* Watson machine learning 
