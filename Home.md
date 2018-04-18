@@ -6,3 +6,6 @@
 * create connection
 * tag define for contents classification
 * Watson machine learning 
+* DW
+* tensorflow & cos
+
